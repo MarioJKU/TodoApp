@@ -4,3 +4,4 @@
 4. Staubsaugen [niedrig]
 5. Buch lesen [niedrig]
 6. Git-Befehle wiederholen [hoch]
+FEHLERHAFTE ZEILE - SYSTEM CRASH
