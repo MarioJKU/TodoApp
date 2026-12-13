@@ -5,3 +5,5 @@
 5. Buch lesen [niedrig]
 6. Git-Befehle wiederholen [hoch]
 7. Unfertiges Feature testen [mittel]
+8. Remote-Aenderung auf GitHub
+9. Lokale Aenderung nach Pull
