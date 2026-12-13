@@ -8,3 +8,4 @@
 8. Remote-Aenderung auf GitHub
 9. Lokale Aenderung nach Pull
 10. Feature Entwickler A - Teil 1
+11. Feature Entwickler A - Teil 2
