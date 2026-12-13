@@ -6,8 +6,5 @@
 6. Git-Befehle wiederholen [hoch]
 7. Unfertiges Feature testen [mittel]
 8. Remote-Aenderung auf GitHub
-<<<<<<< HEAD
 9. Lokale Aenderung nach Pull
-=======
->>>>>>> c6b94b9 (Add task to update remote changes on GitHub)
-9. Lokale Aenderung nach Pull
+10. Feature Entwickler A - Teil 1
