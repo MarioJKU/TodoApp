@@ -58,3 +58,5 @@ Einfache Aufgabenverwaltung für Übung 4.
 Team-Notiz von Entwickler B - Teil 
 
 Team-Notiz von Entwickler B - Teil 
+
+Team-Notiz von Entwickler B - Teil 
