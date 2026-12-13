@@ -54,3 +54,7 @@ Einfache Aufgabenverwaltung für Übung 4.
 - **Aufgabe von Pull/Merge Reqüsts:** Ermöglichen Code-Reviews, Diskussionen und automatisierte Checks vor dem Merge in den Ziel-Branch.
 - **Warum Hauptbranch stabil halten?** main repräsentiert den lauffähigen/auslieferbaren Stand und bildet die Basis für alle anderen Branches.
 
+
+Team-Notiz von Entwickler B - Teil 
+
+Team-Notiz von Entwickler B - Teil 
