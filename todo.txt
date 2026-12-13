@@ -1,11 +1,11 @@
 1. Einkaufen gehen [mittel]
-2. SE Uebung 4 erledigen [hoch]
+2. SE Übung 4 erledigen [hoch]
 3. Sport machen [niedrig]
 4. Staubsaugen [niedrig]
 5. Buch lesen [niedrig]
 6. Git-Befehle wiederholen [hoch]
 7. Unfertiges Feature testen [mittel]
-8. Remote-Aenderung auf GitHub
-9. Lokale Aenderung nach Pull
-10. Feature Entwickler A - Teil 1
-11. Feature Entwickler A - Teil 2
+8. Remote-Änderung auf GitHub [mittel]
+9. Lokale Änderung nach Pull [mittel]
+10. Feature Entwickler A - Teil 1 [mittel]
+11. Feature Entwickler A - Teil 2 [mittel]
