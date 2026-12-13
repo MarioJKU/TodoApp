@@ -4,3 +4,4 @@
 4. Staubsaugen [niedrig]
 5. Buch lesen [niedrig]
 6. Git-Befehle wiederholen [hoch]
+7. Unfertiges Feature testen [mittel]
